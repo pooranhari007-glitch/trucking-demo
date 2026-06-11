@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Titan Motors — Futuristic trucking manufacturer. Heavy duty, electric fleet, and long haul trucks.">
+  <title>Titan Motors — Engineering the Future of Haulage</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="demo-banner">DEMO PREVIEW · FUTURISTIC TRUCKING MANUFACTURER WEBSITE</div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">TITAN <span>MOTORS</span></a>
+      <nav class="nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="trucks.html">Trucks</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn">Get Quote</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <nav class="nav-mobile">
+      <a href="index.html">Home</a>
+      <a href="trucks.html">Trucks</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-label">Next-Gen Truck Manufacturing</span>
+        <h1>Engineering the <span class="highlight">Future</span> of Haulage</h1>
+        <p>Precision-built trucks for every mission — heavy duty, electric fleet, and long haul. Advanced technology meets industrial strength.</p>
+        <div class="hero-btns">
+          <a href="trucks.html" class="btn">Explore Trucks</a>
+          <a href="contact.html" class="btn btn-outline">Request Quote</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-truck-wrap">
+          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=1200&q=80" alt="Titan truck">
+          <div class="hero-scan"></div>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat"><strong>40+</strong><span>Years</span></div>
+          <div class="hero-stat"><strong>3</strong><span>Truck Lines</span></div>
+          <div class="hero-stat"><strong>50K+</strong><span>Units Sold</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trucks-section" id="trucks">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Our Fleet</div>
+        <h2>Three Trucks. Infinite Possibilities.</h2>
+        <p>Each model engineered for a distinct mission — with cutting-edge animations, specs, and performance data on every page.</p>
+      </div>
+      <div id="truck-cards" class="trucks-grid"></div>
+    </div>
+  </section>
+
+  <section class="features-strip">
+    <div class="container features-grid">
+      <div class="feature-item">
+        <div class="feature-icon">⚡</div>
+        <h4>Advanced Tech</h4>
+        <p>AI-assisted systems and smart fleet management</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🛡</div>
+        <h4>Built Tough</h4>
+        <p>Reinforced frames tested in extreme conditions</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🌱</div>
+        <h4>Sustainable</h4>
+        <p>Electric fleet options for zero-emission logistics</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🔧</div>
+        <h4>Global Support</h4>
+        <p>Service network across 40+ countries</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="cta-glow"></div>
+    <div class="container">
+      <h2>Ready to Move Forward?</h2>
+      <p>Contact our team for specs, fleet pricing, or a custom build consultation.</p>
+      <a href="contact.html" class="btn">Contact Sales</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">TITAN <span>MOTORS</span></a>
+          <p>Futuristic trucking manufacturer. Heavy duty, electric, and long haul solutions.</p>
+        </div>
+        <div>
+          <h4>Models</h4>
+          <div class="footer-links">
+            <a href="truck.html?id=heavy-duty">Titan X9000</a>
+            <a href="truck.html?id=electric">Titan Volt E</a>
+            <a href="truck.html?id=long-haul">Titan Horizon</a>
+          </div>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <div class="footer-links">
+            <a href="tel:+18005551234">+1 800 555 1234</a>
+            <a href="mailto:sales@titanmotors.com">sales@titanmotors.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Titan Motors. Demo for proposal.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/trucks.js"></script>
+  <script src="js/main.js"></script>
+  <script>renderTruckCards('truck-cards');</script>
+</body>
+</html>

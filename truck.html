@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Truck Model — Titan Motors</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="demo-banner">DEMO PREVIEW · FUTURISTIC TRUCKING MANUFACTURER WEBSITE</div>
+
+  <header class="header scrolled">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">TITAN <span>MOTORS</span></a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="trucks.html" class="active">Trucks</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn">Get Quote</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+    <nav class="nav-mobile">
+      <a href="index.html">Home</a>
+      <a href="trucks.html">Trucks</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="truck-detail" id="truck-detail">
+    <div class="container">
+      <div class="detail-hero">
+        <div class="detail-image">
+          <img id="detail-image" src="" alt="">
+        </div>
+        <div class="detail-content">
+          <div class="truck-type" id="detail-type"></div>
+          <h2 id="detail-name"></h2>
+          <p id="detail-desc"></p>
+          <div id="detail-specs" class="detail-specs-grid"></div>
+          <div id="detail-features" class="truck-specs" style="margin-bottom:28px;"></div>
+          <a href="contact.html" class="btn">Request Quote</a>
+        </div>
+      </div>
+
+      <div class="contact-grid" style="max-width:600px;margin:0 auto;">
+        <form style="grid-column:1/-1;">
+          <input type="hidden" name="model" value="">
+          <h3 style="font-family:Orbitron,sans-serif;margin-bottom:20px;">Enquire About This Model</h3>
+          <div class="form-group">
+            <label>Name</label>
+            <input type="text" required>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" required>
+          </div>
+          <div class="form-group">
+            <label>Company</label>
+            <input type="text">
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Fleet size, timeline, requirements..."></textarea>
+          </div>
+          <button type="submit" class="btn">Send Enquiry</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border:none;padding:0;">
+        <span>&copy; 2026 Titan Motors. <a href="trucks.html" style="color:var(--accent);">← All Models</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/trucks.js"></script>
+  <script src="js/main.js"></script>
+  <script>initTruckDetail();</script>
+</body>
+</html>
